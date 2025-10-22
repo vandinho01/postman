@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Postman Público</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column; /* coloca o título acima da grade */
+      justify-content: flex-start; /* começa do topo */
+      align-items: center; /* centraliza horizontalmente */
+      height: 100vh;
+      background-color: white;
+      margin: 0;
+      padding-top: 40px; /* espaço entre o topo e o título */
+      box-sizing: border-box;
+    }
+    
+    h1 {
+      font-family: 'Poppins', Arial, sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-align: center;
+      margin-bottom: 50px;
+      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      animation: brilho 3s infinite alternate;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 220px);
+      grid-template-rows: repeat(4, 140px);
+      gap: 30px;
+    }
+
+    .box {
+      background-color: #0047FF;
+      color: white;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 8px;
+      padding: 20px;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .box:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      background-color: #0036cc;
+    }
+
+    .box p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Saipos 🐿️</h1>
+
+  <div class="grid">
+    <div class="box" onclick="window.location.href='/abrirmesa'"><p>Abrir mesa</p></div>
+    <div class="box" onclick="window.location.href='/fecharmesa'"><p>Fechar Mesa</p></div>
+    <div class="box" onclick="window.location.href=''"><p>Deleção de pagamento</p></div>
+    <div class="box" onclick="window.location.href=''"><p>Função 4</p></div>
+
+    <div class="box" onclick="window.location.href=''"><p>Função 5</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 6</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 7</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 8</p></div>
+
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 9</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 10</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 11</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 12</p></div>
+
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 13</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 14</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 15</p></div>
+    <div class="box" onclick="window.location.href='abrirmesa.html'"><p>Função 16</p></div>
+  </div>
+</body>
+</html>
